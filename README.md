@@ -67,10 +67,6 @@ The five shifts are not every possible one. Allowing all 22 shifts of 4 to 7 hou
 - Every worker is assumed to be equally fast and accurate.
 - It plans one day, not a full week with days off.
 
-## How AI helped
-
-**Claude** reviewed my coursework and pointed out that the whole-number rule matters. It also solved the two what-if tests and added them to the workbook, corrected some workbook notes, made the chart, and drafted this README from my report.
-
 ## Source
 
 Case: "Chase Manhattan Bank", Chapter 3, in Balakrishnan, N., Render, B., and Stair, R. M. (2013). *Managerial Decision Modeling with Spreadsheets* (3rd ed.). Pearson. Completed for DAT 610, Decision Modeling, at Pace University.
