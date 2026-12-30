@@ -8,7 +8,7 @@ I built an Excel model for a textbook case about Chase Manhattan Bank's money tr
 
 **See the work:** [Excel model](bank_staffing_model.xlsx)
 
-![Bar chart of the people needed and spare staff each hour. There are no spare staff from 1 to 4 PM or from 5 to 7 PM.](images/hourly_staffing.png)
+![Bar chart of the people needed and spare staff each hour. There are no spare staff from 1 to 4 PM or from 5 to 7 PM.](hourly_staffing.png)
 
 ## Why it matters
 
